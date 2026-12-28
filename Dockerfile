@@ -1,3 +1,4 @@
+# 파일: Dockerfile (저장소 루트)
 FROM node:24-slim
 WORKDIR /app
 COPY app/server.js ./server.js
